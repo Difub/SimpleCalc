@@ -1,0 +1,10 @@
+<resources>
+<string name="app_name">SimpleCalc</string>
+<string name="calculator_tab">Калькулятор</string>
+<string name="history_tab">История</string>
+<string name="enter_expression">Введите выражение</string>
+<string name="calculate">Вычислить</string>
+<string name="clear_history">Очистить историю</string>
+<string name="empty_history">История пуста</string>
+<string name="calculation_history">История вычислений</string>
+</resources>
