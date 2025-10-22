@@ -42,7 +42,6 @@ class CalculatorFragment : Fragment() {
             viewModel.calculate()
         }
 
-        // Настройка кнопок цифр и операций
         setupNumberButtons()
     }
 

@@ -13,17 +13,17 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
             android:text="Калькулятор"
             android:textSize="24sp"
-            android:textStyle="bold"
-            android:gravity="center"
-            android:layout_marginBottom="24dp" />
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/etExpression"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Введите выражение (например: 2+2)"
+            android:hint="Введите выражение (пример: 2+2)"
             android:inputType="text"
             android:textSize="18sp"
             android:layout_marginBottom="16dp" />

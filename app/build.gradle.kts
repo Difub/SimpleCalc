@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    id("com.google.dagger.hilt.android")
+    id("kotlin-kapt")
 }
 
 android {
@@ -52,8 +54,18 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
+    // https://mvnrepository.com/artifact/com.google.dagger/hilt-android-gradle-plugin
+    // implementation("com.google.dagger:hilt-android-gradle-plugin:2.57.2")
+
+
     // Hilt для Dependency Injection
     implementation ("com.google.dagger:hilt-android:2.48.1")
+    kapt("com.google.dagger:hilt-compiler:2.48.1")
+
+    // Для Hilt с ViewModel
+    implementation("androidx.hilt:hilt-navigation-compose:1.1.0")
+    // или для фрагментов:
+    implementation("androidx.hilt:hilt-navigation-fragment:1.1.0")
 
 
 }
